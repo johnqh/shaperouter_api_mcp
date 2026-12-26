@@ -1,5 +1,14 @@
 # ShapeRouter API MCP
 
+> **Deprecated.** The ShapeRouter API now serves its own MCP server at
+> `https://api.shaperouter.com/mcp`, with browser sign-in instead of pasted
+> keys. Its tools, resources, prompts, and skills live in `shaperouter_api`
+> (`src/mcp/`, `skills/`) and `shapeshyft_service` (`src/mcp/`), next to the
+> routes they wrap; make changes there, not here. Download the plugin from
+> the ShapeRouter dashboard (API Keys) or `GET /mcp/plugin.zip`. This stdio
+> server keeps working for existing installs but receives no new tools.
+
+
 > **Git policy — never auto-commit or auto-push.** Leave work in the working tree.
 > Run `git commit`/`git push`/`gh pr create`/`scripts/push_all.sh` **only when the user
 > asks in that turn** — earlier approval does not carry forward, and finishing a task is
